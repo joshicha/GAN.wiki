@@ -1,8 +1,8 @@
 Welcome to the GAN wiki!
-https://analyticsdefined.com/implementing-principal-component-analysis/
+
 
 # Basic introduction to CNN
-
+https://adeshpande3.github.io/A-Beginner%27s-Guide-To-Understanding-Convolutional-Neural-Networks/
 
 # Tutorial on Tensorflow
 https://github.com/aymericdamien/TensorFlow-Examples
