@@ -1,6 +1,10 @@
 Welcome to the GAN wiki!
 
 
+# More GAN blog(y) stuff
+https://medium.com/@devnag/generative-adversarial-networks-gans-in-50-lines-of-code-pytorch-e81b79659e3f
+
+
 # Basic introduction to CNN
 https://adeshpande3.github.io/A-Beginner%27s-Guide-To-Understanding-Convolutional-Neural-Networks/
 
