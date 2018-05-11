@@ -1,6 +1,8 @@
 Welcome to the GAN wiki!
 
 
+# GAN (Pytorch stuff)
+
 # More GAN blog(y) stuff
 https://medium.com/@devnag/generative-adversarial-networks-gans-in-50-lines-of-code-pytorch-e81b79659e3f
 
