@@ -1,5 +1,8 @@
 Welcome to the GAN wiki!
 
+# GAN (Tensorflow)
+
+http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/
 
 # GAN (Pytorch stuff)
 
