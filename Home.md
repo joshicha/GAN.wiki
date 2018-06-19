@@ -1,5 +1,13 @@
 Welcome to the GAN wiki!
 
+
+
+# GAN (more stuff...might be repetition)
+
+https://blog.openai.com/generative-models/
+
+
+https://github.com/hwalsuklee/tensorflow-GAN-1d-gaussian-ex
 # GAN (Tensorflow)
 
 http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/
