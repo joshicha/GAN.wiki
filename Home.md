@@ -1,6 +1,8 @@
 Welcome to the GAN wiki!
 
+# GAN (mathematics)
 
+https://lilianweng.github.io/lil-log/
 
 # GAN (more stuff...might be repetition)
 
